@@ -24,9 +24,9 @@ The first verification reports one completed unit and 'output' as the next unit.
 - examples/: synthetic inputs and reports
 - SKILL.md and agents/: original Codex-facing skill and metadata; the CLI works on its own
 
-## Grok Build demo recipe
+## Grok Build demo: verified across two live sessions
 
-From a new session, ask your coding agent to run the 'verify' command, inspect only the next unit's materials, then write a result for review before committing. To demo recovery, close the first session after the 'input' commit and continue in a second session. This archive ships no Grok provider integration, and this specific client workflow has not been tested with Grok Build. No scheduling or quota monitoring is implemented.
+From a new session, ask your coding agent to run the 'verify' command, inspect only the next unit's materials, then write a result for review before committing. To demo recovery, close the first session after the 'input' commit and continue in a second session. This repository does not ship a Grok provider integration. The [live verification report](examples/grok-build/live-verification.md) shows two authenticated Grok Build sessions, completed work (2/2), and a controlled source-drift rejection. No scheduling or quota monitoring is implemented.
 
 See the [two-session recipe](examples/grok-build/README.md). The project was created with Codex assistance. Original project code is licensed under MIT.
 
