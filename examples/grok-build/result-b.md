@@ -1,0 +1,1 @@
+Reviewed the dated [Requests snapshot](batch-b.md). GitHub activity counts do not establish quality. A capped sample or missing stable Release requires separate evidence before drawing stronger conclusions.

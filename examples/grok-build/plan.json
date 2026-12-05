@@ -1,0 +1,15 @@
+{
+  "objective": "Compare two public GitHub repository snapshots",
+  "units": [
+    {
+      "id": "a",
+      "task": "Review the CPython snapshot",
+      "acceptance": "Identify one limitation and link the evidence"
+    },
+    {
+      "id": "b",
+      "task": "Review the Requests snapshot",
+      "acceptance": "Identify one limitation and link the evidence"
+    }
+  ]
+}

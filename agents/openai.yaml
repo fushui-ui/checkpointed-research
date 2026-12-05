@@ -1,0 +1,4 @@
+interface:
+  display_name: "分批研究与断点续研"
+  short_description: "在额度与上下文受限时分批研究，保存证据和检查点，避免重复阅读并可靠续接"
+  default_prompt: "使用 $checkpointed-research，沿用现有研究资料与检查点，完成下一个可验收单元并保存结果，不自动创建定时任务。"

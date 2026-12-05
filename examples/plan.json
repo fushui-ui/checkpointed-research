@@ -1,0 +1,15 @@
+{
+  "objective": "Document a two-part demo",
+  "units": [
+    {
+      "id": "input",
+      "task": "Document the input",
+      "acceptance": "Record a conclusion with a line range"
+    },
+    {
+      "id": "output",
+      "task": "Document the output",
+      "acceptance": "Record a conclusion with a line range"
+    }
+  ]
+}

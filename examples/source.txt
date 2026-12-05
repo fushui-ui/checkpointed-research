@@ -1,0 +1,3 @@
+The demo has two parts.
+The first part documents the input.
+The second part documents the output.
